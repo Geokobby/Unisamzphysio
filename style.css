@@ -6,6 +6,10 @@
     padding: 0px;
 }
 
+.main{
+    font-family: sans-serif;
+}
+
 #hero{
     /* border: solid 1px red;
     background-color: red; */
@@ -15,7 +19,7 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
     background-size: cover;
     background-position: center;
    background-repeat: no-repeat;
-   background-color: hsla(348, 49%, 32%,45%);
+   background-color: hsla(348, 49%, 32%,70%);
     background-blend-mode:soft-light ;
    
 }
@@ -28,8 +32,8 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
     margin-inline: 10em;
     border-radius: 25em;
     background-color: #D9D9D9;
-    font-family: sans-serif;
-    font-weight: 510;
+    
+    font-weight: 700;
     
 
 }
@@ -89,4 +93,36 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
     cursor: pointer;
     margin-top: 4em;
     margin-bottom: 20em;
+}
+
+.serve_head{
+    text-align: center;
+    margin-top: 2em;
+}
+
+.who{
+    display: flex;
+    margin-top: 2em;
+    
+}
+
+.img-div{
+    background-image: url(images/doctor-taking-care-afro-american-child.jpg);
+    padding: 10em ;
+    background-position: center;
+    background-size: cover;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+}
+.serve_class{
+    display: block;
+    
+    margin-inline: 2em;
+    
+    border: solid 1px red;
+    
+}
+
+.serve_class p{
+    font-size: 12px;
 }
