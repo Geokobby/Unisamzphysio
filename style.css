@@ -103,23 +103,21 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
 .who{
     display: flex;
     margin-top: 2em;
+    width: 100%;
     
 }
 
 .img-div{
-    background-image: url(images/doctor-taking-care-afro-american-child.jpg);
-    padding: 10em ;
-    background-position: center;
-    background-size: cover;
-    border-top-left-radius: 30px;
-    border-top-right-radius: 30px;
+   
+    border-top-left-radius: 2em;
+    border-top-right-radius: 2em;
+ 
 }
 .serve_class{
     display: block;
     
     margin-inline: 2em;
     
-    border: solid 1px red;
     
 }
 
