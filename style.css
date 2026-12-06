@@ -95,9 +95,13 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
     margin-bottom: 20em;
 }
 
+
+.sec_div{
+    margin-top: 3em;
+    
+}
 .serve_head{
     text-align: center;
-    margin-top: 2em;
 }
 
 .who{
@@ -123,4 +127,25 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
 
 .serve_class p{
     font-size: 12px;
+}
+
+#family_choose{
+    /* border: solid 1px red; */
+    margin-left: 2em;
+    font-size: 80px;
+  
+}
+
+.family_div{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.choose_list{
+    margin-bottom: 1em;
+    padding: 1.5em;
+    background-color: #D9D9D9;
+    width: 80%;
+    border-radius: 1em;
 }
