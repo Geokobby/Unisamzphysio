@@ -96,6 +96,7 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
 }
 
 
+/* family Choose Us Section */
 .sec_div{
     margin-top: 3em;
     
@@ -142,10 +143,52 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
     
 }
 
+/* client section */
+
 .choose_list{
     margin-bottom: 1em;
     padding: 1.5em;
     background-color: #D9D9D9;
     width: 80%;
     border-radius: 1em;
+}
+
+.client_rv{
+    background-color: #7A2A3A;
+    color: white;
+    margin-top: 3em;
+      
+}
+
+.client_container{
+    /* margin-inline: 10em; */
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 13px;
+
+}
+
+.client_tlt{
+    padding: 1.5em;
+    text-align: center;
+}
+
+.client_txt_div{
+    /* border: solid 1px white; */
+    width: 23%;
+}
+
+.client_txt{
+    border-bottom: solid white 1px;
+    padding-block: 1em;
+    margin-bottom: 1em;
+}
+
+.client_img-txt{
+    display: flex;
+    align-items: center;
+}
+
+.client_img{
+    margin-right: 10px;
 }
