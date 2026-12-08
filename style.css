@@ -156,8 +156,8 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
 .client_rv{
     background-color: #7A2A3A;
     color: white;
-    margin-top: 3em;
-      
+    margin-block: 3em;
+   padding-block: 2em;   
 }
 
 .client_container{
@@ -191,4 +191,21 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
 
 .client_img{
     margin-right: 10px;
+}
+
+.journey{
+    text-align: center;
+    margin-block: 5em;
+}
+
+.j_tlt{
+    font-size: 30px;
+}
+
+.j_txt{
+    font-weight: bold;
+}
+
+.journey_txt{
+    margin-block: .5em;
 }
