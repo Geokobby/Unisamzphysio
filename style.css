@@ -219,6 +219,16 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
      display: flex;
     align-items: center;
     justify-content: space-evenly;
+    border-top-right-radius: 2em;
+    border-top-left-radius: 2em;
+}
+
+.footer_soc{
+    padding-block: .5em;
+}
+
+svg{
+     margin-inline: .2em; 
 }
 
 .footer_appt{
@@ -240,4 +250,9 @@ background-image: url(images/ale-romo-CLiwQXx7kT8-unsplash.jpg);
     text-decoration: none;
    color: white;
    cursor: pointer;
+ 
+}
+
+.footer_linkItem{
+      margin-bottom: 1em;
 }
